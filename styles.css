@@ -7,3 +7,6 @@
 
 /* Actual uploaded brand artwork replaces action arrows */
 .btn .beyond-symbol,.nav-cta .beyond-symbol,.text-link .beyond-symbol,.fake-search .beyond-symbol{width:36px;height:28px;object-fit:contain;border-radius:5px;margin:0 0 0 8px;flex-shrink:0}.btn{gap:4px}.nav-cta{display:inline-flex;align-items:center}.community article>.beyond-symbol{width:64px;height:44px;object-fit:contain;border-radius:6px;margin:0 0 12px}.fake-search>.beyond-symbol{margin-left:auto}
+
+/* Minimal editorial controls */
+.btn,.nav-cta{gap:0;letter-spacing:-.015em;border-radius:7px;min-height:48px;padding:14px 24px}.primary,.nav-cta,.radio .light{background:#e4c58c;color:#10241e}.outline{background:transparent;border:1px solid #ffffff65}.join .dark-btn{background:#102722}.join .border-btn{border:1px solid #c4cec6;background:transparent}.text-link{display:inline-block}.hero-photo{opacity:.8}.hero-shade{background:linear-gradient(90deg,#081c19ed 0%,#09221da8 48%,#0a211b20 100%),linear-gradient(0deg,#091c19a0,transparent 60%)}.hero h1{font-weight:800;letter-spacing:-.065em}.feature-img{border-radius:10px}.brand-mark{object-fit:cover}.join .buttons{gap:10px}@media(max-width:550px){.join .buttons{display:grid;grid-template-columns:1fr}.join .btn{width:100%;justify-content:center}.hero .btn{padding:13px 18px}.hero h1{font-size:clamp(45px,12vw,60px)}}
