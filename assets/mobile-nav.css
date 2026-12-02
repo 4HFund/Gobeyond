@@ -18,7 +18,7 @@ body > header > nav[aria-label="Main navigation"]{height:100%;min-height:0;max-w
 body > header > nav[aria-label="Main navigation"] img{width:156px;height:auto;display:block}
 body > header > nav[aria-label="Main navigation"] > div{display:flex;align-items:center;gap:20px;flex-wrap:nowrap;overflow:visible}
 .gb-header-toggle{display:none}
-body:has(> header > nav[aria-label="Main navigation"]) main{padding-top:88px;background:#0c211d}
+body:has(> header > nav[aria-label="Main navigation"]) main{padding-top:88px;background:transparent}
 body:has(> header > nav[aria-label="Main navigation"]) main > section[id]{scroll-margin-top:88px}
 @media(max-width:900px){
 body > header:has(> nav[aria-label="Main navigation"]){top:10px;height:58px;padding:0 14px}
