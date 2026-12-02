@@ -9,3 +9,26 @@
   .glass-dock a[aria-current="page"] svg{filter:drop-shadow(0 0 5px #efb64b99)}
   .glass-dock a[aria-current="page"]:after{content:"";position:absolute;bottom:0;width:26px;height:2px;border-radius:2px;background:#efc47b}
 }
+
+
+/* Match the homepage floating header on interior pages. */
+body:has(> header > nav[aria-label="Main navigation"]){padding-top:0}
+body > header:has(> nav[aria-label="Main navigation"]){position:fixed;top:12px;left:50%;transform:translateX(-50%);width:calc(100% - 28px);max-width:1320px;height:64px;border:1px solid #ffffff38;border-radius:36px;background:linear-gradient(135deg,#263c38e8,#102522dc);backdrop-filter:blur(22px) saturate(140%);-webkit-backdrop-filter:blur(22px) saturate(140%);box-shadow:0 8px 30px #0003;z-index:100;padding:0 22px;box-sizing:border-box;color:white}
+body > header > nav[aria-label="Main navigation"]{height:100%;min-height:0;max-width:none;padding:0;margin:0;display:flex;align-items:center;justify-content:space-between;gap:12px;overflow:visible}
+body > header > nav[aria-label="Main navigation"] img{width:156px;height:auto;display:block}
+body > header > nav[aria-label="Main navigation"] > div{display:flex;align-items:center;gap:20px;flex-wrap:nowrap;overflow:visible}
+.gb-header-toggle{display:none}
+body:has(> header > nav[aria-label="Main navigation"]) main{padding-top:88px;background:#0c211d}
+body:has(> header > nav[aria-label="Main navigation"]) main > section[id]{scroll-margin-top:88px}
+@media(max-width:900px){
+body > header:has(> nav[aria-label="Main navigation"]){top:10px;height:58px;padding:0 14px}
+body > header > nav[aria-label="Main navigation"] img{width:132px}
+body > header > nav[aria-label="Main navigation"] > div{display:none;position:absolute;top:66px;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;padding:12px;border:1px solid #ffffff30;border-radius:20px;background:#102522f5;box-shadow:0 12px 32px #0004;max-height:70vh;overflow:auto}
+body > header > nav[aria-label="Main navigation"] > div.gb-open{display:flex}
+body > header > nav[aria-label="Main navigation"] > div a{padding:12px 14px;color:white}
+body > header > nav[aria-label="Main navigation"] > div a[aria-current]{color:#e4c58c}
+.gb-header-toggle{display:grid;place-items:center;width:44px;height:44px;border:0;background:transparent;color:white;cursor:pointer;padding:0}
+body:has(> header > nav[aria-label="Main navigation"]) main{padding-top:76px}
+}
+/* Neutralize legacy generic nav sizing on the shared dock. */
+@media(max-width:760px){nav.glass-dock{min-height:0;margin:0;gap:0;overflow:visible;max-width:460px}}
