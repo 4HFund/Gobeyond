@@ -32,3 +32,20 @@ body:has(> header > nav[aria-label="Main navigation"]) main{padding-top:76px}
 }
 /* Neutralize legacy generic nav sizing on the shared dock. */
 @media(max-width:760px){nav.glass-dock{min-height:0;margin:0;gap:0;overflow:visible;max-width:460px}}
+
+/* Interior page finishing: keep contrast local and spacing deliberate. */
+body:has(> header > nav[aria-label="Main navigation"]) main{padding-top:0;background:transparent}
+body:has(> header > nav[aria-label="Main navigation"]) main > section:first-child{padding-top:clamp(104px,12vw,150px)!important}
+body:has(> header > nav[aria-label="Main navigation"]) main > section:not(:first-child){scroll-margin-top:88px}
+body:has(> header > nav[aria-label="Main navigation"]) main .dark{color:#f4f5ef}
+body:has(> header > nav[aria-label="Main navigation"]) main .dark .split p{color:#d0ded5}
+body:has(> header > nav[aria-label="Main navigation"]) main .cta .kicker{color:#e4c58c}
+body:has(> header > nav[aria-label="Main navigation"]) main .tile{border-radius:16px}
+body:has(> header > nav[aria-label="Main navigation"]) main .btn{border-radius:10px;min-height:46px}
+body:has(> header > nav[aria-label="Main navigation"]) main .grid>*{min-width:0}
+body:has(> header > nav[aria-label="Main navigation"]) main img{max-width:100%}
+@media(max-width:480px){
+body:has(> header > nav[aria-label="Main navigation"]) main h1{overflow-wrap:break-word}
+body:has(> header > nav[aria-label="Main navigation"]) main .tile p{font-size:14px}
+body:has(> header > nav[aria-label="Main navigation"]) main .tools input,body:has(> header > nav[aria-label="Main navigation"]) main .tools select{font-size:16px}
+}
